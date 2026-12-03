@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register | [E-Cell Name]</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="/">[E-Cell Name]</a>
+  <nav aria-label="Main"><a href="/">Home</a><a href="/about">About</a><a href="/events">Events</a><a href="/sponsors">Sponsors</a><a href="/team">Team</a><a href="/contact">Contact</a><a class="btn-nav" href="/register" aria-current="page">Register</a></nav>
+</header>
+<main id="main">
+<section class="page-head"><h1>Register</h1><p>Sign up for an upcoming event. We will confirm by email.</p></section>
+<section class="block narrow">
+  <!-- TODO: point action to your form handler (Formspree, Google Form, Vercel function) -->
+  <form class="form" action="#" method="post">
+    <label>Full name<input type="text" name="name" required autocomplete="name"></label>
+    <label>Email<input type="email" name="email" required autocomplete="email"></label>
+    <label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+    <label>College / Institute<input type="text" name="college"></label>
+    <label>Year of study
+      <select name="year"><option value="">Select</option><option>1st year</option><option>2nd year</option><option>3rd year</option><option>4th year</option><option>Other</option></select>
+    </label>
+    <label>Event
+      <select name="event" required><option value="">Select an event</option><option>[Event Name 1]</option><option>[Event Name 2]</option></select>
+    </label>
+    <label>Anything we should know? (optional)<textarea name="notes" rows="4"></textarea></label>
+    <button class="btn" type="submit">Register</button>
+  </form>
+</section>
+</main>
+<footer class="site-footer">
+  <div>
+    <strong>[E-Cell Name]</strong>
+    <p>[College / Institute Name], [City]</p>
+  </div>
+  <div class="foot-links">
+    <a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">X</a><a href="#">YouTube</a>
+  </div>
+  <p class="fine">&copy; 2026 [E-Cell Name]. All rights reserved.</p>
+</footer>
+</body>
+</html>
