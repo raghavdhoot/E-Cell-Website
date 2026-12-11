@@ -85,3 +85,20 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;bo
   .site-footer{grid-template-columns:1fr}.foot-links a{margin:0 1.25rem 0 0}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Previous speakers carousel */
+.speakers{padding-left:0;padding-right:0}
+.speakers>h2,.speakers>p{padding:0 clamp(1rem,5vw,4rem)}
+.marquee{display:flex;overflow:hidden;margin-top:2rem;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-group{display:flex;flex-shrink:0;min-width:100%;justify-content:space-around;gap:1.5rem;padding-right:1.5rem;animation:scroll 40s linear infinite}
+.marquee:hover .marquee-group,.marquee:focus-within .marquee-group{animation-play-state:paused}
+.speaker{flex:0 0 15rem;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:1rem}
+.speaker .photo{aspect-ratio:4/5}
+.speaker .role{color:#44466e;margin:0 0 .35rem}
+.speaker .talk{font-size:.9rem;margin:0;color:#44466e}
+@keyframes scroll{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){
+  .marquee{overflow-x:auto;-webkit-mask-image:none;mask-image:none;padding:0 clamp(1rem,5vw,4rem)}
+  .marquee-group{animation:none;min-width:0}
+  .marquee-group[aria-hidden=true]{display:none}
+}
