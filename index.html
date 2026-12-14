@@ -8,9 +8,25 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<style>
+/* Home page theme: cream-to-gold-to-navy gradient (from the supplied image) */
+:root{--cream:#F3E7CE;--gold:#D4AF5A;--navy:#273859;--night:#0C111E}
+.sky{background:linear-gradient(180deg,#F3E7CE 0%,#F3E7CE 32%,#D4AF5A 48%,#273859 66%,#131B2E 88%,#0C111E 100%);background-size:100% 100%;background-repeat:no-repeat}
+.sky .site-header{background:rgba(247,235,208,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom-color:rgba(21,22,58,.12)}
+.sky .hero{background:transparent;color:var(--ink)}
+.sky .hero .btn{background:var(--night);color:#fff;border-color:var(--night)}
+.sky .hero .btn:hover{background:var(--navy);border-color:var(--navy)}
+.sky .sticky{background:var(--night);color:#fff;box-shadow:0 14px 0 -6px rgba(16,22,43,.25)}
+.sky .sticky a{color:var(--gold)}
+.sky .sticky-label{color:var(--gold)}
+.sky .speakers>h2,.sky .speakers>p{color:#fff}
+.stats,.site-footer{background:var(--night)}
+.stat-row b{color:var(--gold)}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="sky">
 <header class="site-header">
   <a class="brand" href="/">E-Cell</a>
   <nav aria-label="Main"><a href="/" aria-current="page">Home</a><a href="/about">About</a><a href="/events">Events</a><a href="/sponsors">Sponsors</a><a href="/team">Team</a><a href="/contact">Contact</a></nav>
@@ -21,7 +37,7 @@
   <div class="hero-copy">
     <h1>Where student ideas become real ventures.</h1>
     <p>[One-line description of what the E-Cell does for students at your college.]</p>
-    <p class="cta-row"><a class="btn ghost-light" href="/about">What we do</a></p>
+    <p class="cta-row"><a class="btn" href="/about">What we do</a></p>
   </div>
   <aside class="sticky" aria-label="Next event">
     <p class="sticky-label">Next up</p>
@@ -48,7 +64,9 @@
     <ul class="marquee-group" aria-hidden="true"><li class="speaker"><div class="photo" role="img" aria-label="Speaker photo placeholder"></div><h3>[Speaker Name]</h3><p class="role">[Title, Company]</p><p class="talk">[Talk topic] &middot; [Event, Year]</p></li><li class="speaker"><div class="photo" role="img" aria-label="Speaker photo placeholder"></div><h3>[Speaker Name]</h3><p class="role">[Title, Company]</p><p class="talk">[Talk topic] &middot; [Event, Year]</p></li><li class="speaker"><div class="photo" role="img" aria-label="Speaker photo placeholder"></div><h3>[Speaker Name]</h3><p class="role">[Title, Company]</p><p class="talk">[Talk topic] &middot; [Event, Year]</p></li><li class="speaker"><div class="photo" role="img" aria-label="Speaker photo placeholder"></div><h3>[Speaker Name]</h3><p class="role">[Title, Company]</p><p class="talk">[Talk topic] &middot; [Event, Year]</p></li><li class="speaker"><div class="photo" role="img" aria-label="Speaker photo placeholder"></div><h3>[Speaker Name]</h3><p class="role">[Title, Company]</p><p class="talk">[Talk topic] &middot; [Event, Year]</p></li></ul>
   </div>
 </section>
-<section class="block stats">
+</main>
+</div>
+<section class="block stats" aria-label="E-Cell in numbers">
   <h2>The E-Cell in numbers</h2>
   <ul class="stat-row">
     <li><b>[00]</b><span>Events hosted</span></li>
@@ -56,7 +74,6 @@
     <li><b>[00]</b><span>Partners</span></li>
   </ul>
 </section>
-</main>
 <footer class="site-footer">
   <div>
     <strong>E-Cell</strong>
