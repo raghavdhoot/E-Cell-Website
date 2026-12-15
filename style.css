@@ -106,3 +106,5 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;bo
 .bullets{list-style:disc;padding-left:1.25rem;margin:0}
 .bullets li{margin-bottom:.9rem;padding-left:.25rem;max-width:62ch}
 .bullets li::marker{color:var(--blue)}
+.page-head .bullets{margin-top:.75rem;font-size:1.15rem}
+.page-head .bullets li{margin-bottom:.4rem;max-width:70ch}
