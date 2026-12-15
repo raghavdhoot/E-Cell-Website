@@ -102,8 +102,3 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;bo
   .marquee-group{animation:none;min-width:0}
   .marquee-group[aria-hidden=true]{display:none}
 }
-/* About page: stacked points */
-.two-col.points{grid-template-columns:1fr;gap:2.5rem;max-width:56rem}
-.two-col.points>div{border-left:4px solid var(--blue);padding-left:1.5rem}
-.two-col.points{counter-reset:pt}
-.two-col.points>div h2::before{counter-increment:pt;content:"0" counter(pt);display:block;font-size:.9rem;color:var(--blue);margin-bottom:.3rem}
