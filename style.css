@@ -102,3 +102,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:none;bo
   .marquee-group{animation:none;min-width:0}
   .marquee-group[aria-hidden=true]{display:none}
 }
+/* About page bullet points */
+.bullets{list-style:disc;padding-left:1.25rem;margin:0}
+.bullets li{margin-bottom:.9rem;padding-left:.25rem;max-width:62ch}
+.bullets li::marker{color:var(--blue)}
